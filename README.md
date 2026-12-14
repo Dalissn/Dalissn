@@ -12,4 +12,4 @@ Passionate about using data to improve healthcare and human well-being, from red
 > Making data science a little more human
 
 📫 Reach me at: nilsond@bc.edu  
-💼 [LinkedIn](www.linkedin.com/in/dalisnilson)
+💼 [LinkedIn](https://www.linkedin.com/in/dalisnilson/)
