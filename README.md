@@ -1,11 +1,15 @@
 # Hi, I'm Dalis! 👋
 
-Graduate student learning **Data Science** with Python  
-Passionate about using data to improve healthcare, from reducing provider burnout to better patient outcomes
+Graduate student learning **Data Science** with Python and Research Assistant at the **Human Flourishing Program at Harvard University**.
+
+Passionate about using data to improve healthcare and human well-being, from reducing provider burnout to improving patient outcomes.
 
 ## Interests
-Data science in healthcare  
+- Healthcare Data Science
+- Human Flourishing & Well-being
+- Data-driven approaches to improving healthcare
 
 > Making data science a little more human
 
-📫 Reach me at: nilsond@bc.edu
+📫 Reach me at: nilsond@bc.edu  
+💼 [LinkedIn](www.linkedin.com/in/dalisnilson)
